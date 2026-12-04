@@ -37,8 +37,10 @@ type IntegrationType struct {
 
 const (
 	IntegrationTypeAudioHookConnector         = "audio-connector"
+	IntegrationTypeAWSLambdaDataActions       = "aws-lambda-data-actions"
 	IntegrationTypeBotTranscriptionConnector  = "bot-transcription-connector"
 	IntegrationTypeGenesysDigitalBotConnector = "genesys-digital-bot-connector"
+	IntegrationTypeGenesysTTSConnector        = "genesys-tts-connector"
 )
 
 // GetID gets the ID of this integration type
